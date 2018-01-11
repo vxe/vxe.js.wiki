@@ -1,0 +1,4 @@
+Welcome to the vxe.js wiki!
+
+- next step is to add examples of DOM manuipulation from JavaScript the definitive guide
+
